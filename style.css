@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #4b89bf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+main {
+    width: 100%;
+    max-width: 400px;
+}
+
+.container {
+    background-color: rgb(97, 11, 246);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.box-large {
+    display: flex;
+    align-items: center;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+#cidade {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+#cidade::placeholder {
+    color: #999;
+}
+
+#img-pesquisa {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+#img-pesquisa:hover {
+    opacity: 0.7;
+}
+
+h2 {
+    margin: 15px 0;
+    color: #333;
+}
+
+#temperatura {
+    font-size: 2.5em;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+#umidade {
+    color: #edebf7;
+}
+
+.box-small {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #18e8f3;
+    border-radius: 10px;
+}
+
+#previsao {
+    color: #666;
+    font-size: 1.2em;
+}
+
+#img-icon {
+    width: 50px;
+    height: 50px;
+}
+
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+    
+    #temperatura {
+        font-size: 2em;
+    }
+    
+    .box-small {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
